@@ -12,11 +12,11 @@ const PRECACHE = [
 
 self.addEventListener('install', event => {
   event.waitUntil(
-    caches
-      .open(CACHE)
-      .then(cache => cache.addAll(PRECACHE))
-      .then(() => self.skipWaiting())
-      .catch(() => self.skipWaiting()),
+    caches.open(CACHE).then(async cache => {
+      // 逐个添加：某个资源缺失（比如图标还没上传）时，不影响应用本体入缓存
+      await Promise.all(PRECACHE.map(url => cache.add(url).catch(() => undefined)));
+      await self.skipWaiting();
+    }),
   );
 });
 
