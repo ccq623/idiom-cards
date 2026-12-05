@@ -1,0 +1,20 @@
+{
+  "id": "./",
+  "name": "成语记忆卡片",
+  "short_name": "成语卡片",
+  "description": "闪卡、测验、默写与间隔复习，学习记录保存在本机。",
+  "lang": "zh-CN",
+  "dir": "ltr",
+  "start_url": "./成语记忆卡片.html",
+  "scope": "./",
+  "display": "standalone",
+  "orientation": "any",
+  "background_color": "#f2f5fb",
+  "theme_color": "#4f6ef7",
+  "categories": ["education", "productivity"],
+  "icons": [
+    { "src": "./icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "./icons/maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
